@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-04-29T12:40:02.019286+00:00",
+  "summaries": {
+    "live_full": "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_repeats_summary.json",
+    "atomic": "prototype/artifacts/reports/repeats_2026-04-29/atomic_context_repeats_summary.json",
+    "overhead_idle": "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_repeats_summary.json",
+    "graph_replay_ablation": "prototype/artifacts/reports/repeats_2026-04-29/graph_replay_ablation_repeats_summary.json"
+  },
+  "headline": {
+    "live_dual_path_detection_f1": {
+      "n": 3,
+      "mean": 0.886267,
+      "stddev": 0.044327,
+      "ci95_half_width": 0.110116,
+      "ci95_low": 0.776151,
+      "ci95_high": 0.996382,
+      "values": [
+        0.8358,
+        0.9041,
+        0.9189
+      ]
+    },
+    "live_dual_path_detection_fpr": {
+      "n": 3,
+      "mean": 0.018533,
+      "stddev": 0.01605,
+      "ci95_half_width": 0.039871,
+      "ci95_low": -0.021338,
+      "ci95_high": 0.058405,
+      "values": [
+        0.0,
+        0.0278,
+        0.0278
+      ]
+    },
+    "atomic_dual_path_detection_recall": {
+      "n": 3,
+      "mean": 0.944467,
+      "stddev": 0.048093,
+      "ci95_half_width": 0.11947,
+      "ci95_low": 0.824996,
+      "ci95_high": 1.063937,
+      "values": [
+        0.9167,
+        0.9167,
+        1.0
+      ]
+    },
+    "atomic_dual_path_detection_f1": {
+      "n": 3,
+      "mean": 0.971,
+      "stddev": 0.025115,
+      "ci95_half_width": 0.062388,
+      "ci95_low": 0.908612,
+      "ci95_high": 1.033388,
+      "values": [
+        0.9565,
+        0.9565,
+        1.0
+      ]
+    },
+    "overhead_runtime_total_cpu_mcores_mean": {
+      "n": 3,
+      "mean": 15.402667,
+      "stddev": 14.710049,
+      "ci95_half_width": 36.541788,
+      "ci95_low": -21.139121,
+      "ci95_high": 51.944455,
+      "values": [
+        32.375,
+        7.5,
+        6.333
+      ]
+    },
+    "overhead_runtime_total_memory_mib_mean": {
+      "n": 3,
+      "mean": 954.236,
+      "stddev": 22.869775,
+      "ci95_half_width": 56.811669,
+      "ci95_low": 897.424331,
+      "ci95_high": 1011.047669,
+      "values": [
+        969.958,
+        964.75,
+        928.0
+      ]
+    },
+    "graph_replay_macro_graph_only_f1": {
+      "n": 3,
+      "mean": 0.372787,
+      "stddev": 0.054631,
+      "ci95_half_width": 0.13571,
+      "ci95_low": 0.237077,
+      "ci95_high": 0.508498,
+      "values": [
+        0.311111,
+        0.392157,
+        0.415094
+      ]
+    },
+    "graph_replay_macro_graph_only_fpr": {
+      "n": 3,
+      "mean": 0.138889,
+      "stddev": 0.027778,
+      "ci95_half_width": 0.069004,
+      "ci95_low": 0.069885,
+      "ci95_high": 0.207893,
+      "values": [
+        0.111111,
+        0.138889,
+        0.166667
+      ]
+    },
+    "graph_replay_macro_graph_fusion_f1": {
+      "n": 3,
+      "mean": 0.543947,
+      "stddev": 0.031191,
+      "ci95_half_width": 0.077482,
+      "ci95_low": 0.466465,
+      "ci95_high": 0.621428,
+      "values": [
+        0.561404,
+        0.5625,
+        0.507937
+      ]
+    },
+    "graph_replay_macro_graph_fusion_fpr": {
+      "n": 3,
+      "mean": 0.259259,
+      "stddev": 0.057824,
+      "ci95_half_width": 0.143643,
+      "ci95_low": 0.115616,
+      "ci95_high": 0.402902,
+      "values": [
+        0.194444,
+        0.277778,
+        0.305556
+      ]
+    }
+  }
+}

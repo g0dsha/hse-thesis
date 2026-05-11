@@ -1,0 +1,47 @@
+{
+  "profile_version": 1,
+  "selection": "benign windows with no semantic tags and no expected/startup/drift context",
+  "source_reports": [
+    "prototype/artifacts/reports/live_shared_builder_noise_trim_check.json"
+  ],
+  "selected_windows": 3,
+  "macro_score_quantile": 0.95,
+  "macro_score_quantile_value": 0.30656030774116516,
+  "macro_score_margin": 0.02,
+  "macro_score_min": 0.3265603077411652,
+  "combined_score_q95": 0.42127197682857515,
+  "local_score_q95": 42.741753,
+  "local_score_min": 18.0,
+  "examples": [
+    {
+      "report": "prototype/artifacts/reports/live_shared_builder_noise_trim_check.json",
+      "scenario_id": "benign-background-trace",
+      "macro_score": 0.30656030774116516,
+      "combined_score": 0.30656030774116516,
+      "local_score": 20.518944,
+      "tags": [
+        "short_window_exec_burst"
+      ]
+    },
+    {
+      "report": "prototype/artifacts/reports/live_shared_builder_noise_trim_check.json",
+      "scenario_id": "benign-background-trace",
+      "macro_score": 0.2870318591594696,
+      "combined_score": 0.2870318591594696,
+      "local_score": 19.053076,
+      "tags": [
+        "short_window_exec_burst"
+      ]
+    },
+    {
+      "report": "prototype/artifacts/reports/live_shared_builder_noise_trim_check.json",
+      "scenario_id": "benign-background-trace",
+      "macro_score": 0.22127197682857513,
+      "combined_score": 0.42127197682857515,
+      "local_score": 42.741753,
+      "tags": [
+        "short_window_exec_burst"
+      ]
+    }
+  ]
+}

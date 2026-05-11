@@ -1,0 +1,570 @@
+{
+  "version": "3",
+  "description": "Whitelist store built from strict benign telemetry only, excluding suspicious overlap and low-entropy binary-aware syscall windows.",
+  "window_size": 5,
+  "min_occurrences": 2,
+  "top_k": 128,
+  "min_unique_tokens": 2,
+  "mode": "binary-aware",
+  "source_datasets": [
+    {
+      "path": "datasets/local_runtime.sample.jsonl",
+      "records": 4,
+      "benign_sequences": 48,
+      "benign_drift_sequences": 0,
+      "suspicious_sequences": 0,
+      "unique_benign_sequences": 34,
+      "unique_benign_drift_sequences": 0,
+      "unique_suspicious_sequences": 0
+    },
+    {
+      "path": "datasets/comparison_scenarios.jsonl",
+      "records": 12,
+      "benign_sequences": 54,
+      "benign_drift_sequences": 66,
+      "suspicious_sequences": 52,
+      "unique_benign_sequences": 10,
+      "unique_benign_drift_sequences": 66,
+      "unique_suspicious_sequences": 9
+    }
+  ],
+  "total_unique_benign_sequences": 44,
+  "total_unique_benign_drift_sequences": 66,
+  "total_unique_suspicious_sequences": 9,
+  "candidate_sequences": 24,
+  "selected_sequences": 24,
+  "hashes": [
+    236831204,
+    995732616,
+    495953231,
+    590093086,
+    413852977,
+    426534385,
+    222051901,
+    197451452,
+    255595357,
+    413795470,
+    179129863,
+    558641136,
+    938152409,
+    317663675,
+    697174987,
+    76696276,
+    458783460,
+    143039700,
+    522550973,
+    902062285,
+    281583574,
+    663670758,
+    705191151,
+    221046866
+  ],
+  "sequences": [
+    [
+      "59@sh",
+      "59@ls",
+      "59@sleep",
+      "59@sh",
+      "59@ls"
+    ],
+    [
+      "59@ls",
+      "59@sleep",
+      "59@sh",
+      "59@ls",
+      "59@sleep"
+    ],
+    [
+      "59@sh",
+      "59@echo",
+      "59@sleep",
+      "59@sh",
+      "59@echo"
+    ],
+    [
+      "59@echo",
+      "59@sleep",
+      "59@sh",
+      "59@echo",
+      "59@sleep"
+    ],
+    [
+      "59@sleep",
+      "59@sh",
+      "59@ls",
+      "59@sleep",
+      "59@sh"
+    ],
+    [
+      "59@sleep",
+      "59@sh",
+      "59@echo",
+      "59@sleep",
+      "59@sh"
+    ],
+    [
+      "59@sh",
+      "59@ls",
+      "59@cat",
+      "59@sleep",
+      "59@sh"
+    ],
+    [
+      "59@ls",
+      "59@cat",
+      "59@sleep",
+      "59@sh",
+      "59@ls"
+    ],
+    [
+      "59@cat",
+      "59@sleep",
+      "59@sh",
+      "59@ls",
+      "59@cat"
+    ],
+    [
+      "59@sleep",
+      "59@sh",
+      "59@ls",
+      "59@cat",
+      "59@sleep"
+    ],
+    [
+      "2@frontend",
+      "3@frontend",
+      "4@frontend",
+      "5@frontend",
+      "6@frontend"
+    ],
+    [
+      "3@frontend",
+      "4@frontend",
+      "5@frontend",
+      "6@frontend",
+      "7@frontend"
+    ],
+    [
+      "4@frontend",
+      "5@frontend",
+      "6@frontend",
+      "7@frontend",
+      "8@frontend"
+    ],
+    [
+      "5@frontend",
+      "6@frontend",
+      "7@frontend",
+      "8@frontend",
+      "9@frontend"
+    ],
+    [
+      "6@frontend",
+      "7@frontend",
+      "8@frontend",
+      "9@frontend",
+      "10@frontend"
+    ],
+    [
+      "7@frontend",
+      "8@frontend",
+      "9@frontend",
+      "10@frontend",
+      "11@frontend"
+    ],
+    [
+      "8@frontend",
+      "9@frontend",
+      "10@frontend",
+      "11@frontend",
+      "12@frontend"
+    ],
+    [
+      "4@checkout",
+      "5@checkout",
+      "6@checkout",
+      "7@checkout",
+      "8@checkout"
+    ],
+    [
+      "5@checkout",
+      "6@checkout",
+      "7@checkout",
+      "8@checkout",
+      "9@checkout"
+    ],
+    [
+      "6@checkout",
+      "7@checkout",
+      "8@checkout",
+      "9@checkout",
+      "10@checkout"
+    ],
+    [
+      "7@checkout",
+      "8@checkout",
+      "9@checkout",
+      "10@checkout",
+      "11@checkout"
+    ],
+    [
+      "8@checkout",
+      "9@checkout",
+      "10@checkout",
+      "11@checkout",
+      "12@checkout"
+    ],
+    [
+      "9@checkout",
+      "10@checkout",
+      "11@checkout",
+      "12@checkout",
+      "13@checkout"
+    ],
+    [
+      "10@checkout",
+      "11@checkout",
+      "12@checkout",
+      "13@checkout",
+      "14@checkout"
+    ]
+  ],
+  "sequence_counts": [
+    {
+      "sequence": [
+        "59@sh",
+        "59@ls",
+        "59@sleep",
+        "59@sh",
+        "59@ls"
+      ],
+      "benign_count": 8,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 8,
+      "hash": 236831204
+    },
+    {
+      "sequence": [
+        "59@ls",
+        "59@sleep",
+        "59@sh",
+        "59@ls",
+        "59@sleep"
+      ],
+      "benign_count": 8,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 8,
+      "hash": 995732616
+    },
+    {
+      "sequence": [
+        "59@sh",
+        "59@echo",
+        "59@sleep",
+        "59@sh",
+        "59@echo"
+      ],
+      "benign_count": 7,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 7,
+      "hash": 495953231
+    },
+    {
+      "sequence": [
+        "59@echo",
+        "59@sleep",
+        "59@sh",
+        "59@echo",
+        "59@sleep"
+      ],
+      "benign_count": 7,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 7,
+      "hash": 590093086
+    },
+    {
+      "sequence": [
+        "59@sleep",
+        "59@sh",
+        "59@ls",
+        "59@sleep",
+        "59@sh"
+      ],
+      "benign_count": 6,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 6,
+      "hash": 413852977
+    },
+    {
+      "sequence": [
+        "59@sleep",
+        "59@sh",
+        "59@echo",
+        "59@sleep",
+        "59@sh"
+      ],
+      "benign_count": 6,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 6,
+      "hash": 426534385
+    },
+    {
+      "sequence": [
+        "59@sh",
+        "59@ls",
+        "59@cat",
+        "59@sleep",
+        "59@sh"
+      ],
+      "benign_count": 3,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 3,
+      "hash": 222051901
+    },
+    {
+      "sequence": [
+        "59@ls",
+        "59@cat",
+        "59@sleep",
+        "59@sh",
+        "59@ls"
+      ],
+      "benign_count": 3,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 3,
+      "hash": 197451452
+    },
+    {
+      "sequence": [
+        "59@cat",
+        "59@sleep",
+        "59@sh",
+        "59@ls",
+        "59@cat"
+      ],
+      "benign_count": 3,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 3,
+      "hash": 255595357
+    },
+    {
+      "sequence": [
+        "59@sleep",
+        "59@sh",
+        "59@ls",
+        "59@cat",
+        "59@sleep"
+      ],
+      "benign_count": 3,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 3,
+      "hash": 413795470
+    },
+    {
+      "sequence": [
+        "2@frontend",
+        "3@frontend",
+        "4@frontend",
+        "5@frontend",
+        "6@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 179129863
+    },
+    {
+      "sequence": [
+        "3@frontend",
+        "4@frontend",
+        "5@frontend",
+        "6@frontend",
+        "7@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 558641136
+    },
+    {
+      "sequence": [
+        "4@frontend",
+        "5@frontend",
+        "6@frontend",
+        "7@frontend",
+        "8@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 938152409
+    },
+    {
+      "sequence": [
+        "5@frontend",
+        "6@frontend",
+        "7@frontend",
+        "8@frontend",
+        "9@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 317663675
+    },
+    {
+      "sequence": [
+        "6@frontend",
+        "7@frontend",
+        "8@frontend",
+        "9@frontend",
+        "10@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 697174987
+    },
+    {
+      "sequence": [
+        "7@frontend",
+        "8@frontend",
+        "9@frontend",
+        "10@frontend",
+        "11@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 76696276
+    },
+    {
+      "sequence": [
+        "8@frontend",
+        "9@frontend",
+        "10@frontend",
+        "11@frontend",
+        "12@frontend"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 458783460
+    },
+    {
+      "sequence": [
+        "4@checkout",
+        "5@checkout",
+        "6@checkout",
+        "7@checkout",
+        "8@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 143039700
+    },
+    {
+      "sequence": [
+        "5@checkout",
+        "6@checkout",
+        "7@checkout",
+        "8@checkout",
+        "9@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 522550973
+    },
+    {
+      "sequence": [
+        "6@checkout",
+        "7@checkout",
+        "8@checkout",
+        "9@checkout",
+        "10@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 902062285
+    },
+    {
+      "sequence": [
+        "7@checkout",
+        "8@checkout",
+        "9@checkout",
+        "10@checkout",
+        "11@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 281583574
+    },
+    {
+      "sequence": [
+        "8@checkout",
+        "9@checkout",
+        "10@checkout",
+        "11@checkout",
+        "12@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 663670758
+    },
+    {
+      "sequence": [
+        "9@checkout",
+        "10@checkout",
+        "11@checkout",
+        "12@checkout",
+        "13@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 705191151
+    },
+    {
+      "sequence": [
+        "10@checkout",
+        "11@checkout",
+        "12@checkout",
+        "13@checkout",
+        "14@checkout"
+      ],
+      "benign_count": 2,
+      "benign_drift_count": 0,
+      "suspicious_count": 0,
+      "separation": 2,
+      "hash": 221046866
+    }
+  ]
+}

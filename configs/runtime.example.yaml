@@ -1,0 +1,91 @@
+environment:
+  workspace_root: .
+  artifacts_dir: artifacts
+  logs_dir: artifacts/logs
+  reports_dir: artifacts/reports
+  raw_results_dir: artifacts/raw
+  raw_graph_dir: artifacts/raw/graphs
+
+runtime:
+  execution_host: linux
+  platform: kubernetes
+  namespace: anomaly-detection
+
+tetragon:
+  grpc_address: localhost:54321
+  tracing_policy_path: src/proposed_bpf/bpf/tracingpolicy.yaml
+
+local_agent:
+  aggregation_window_ms: 100
+  rolling_hash_window: 5
+  rolling_hash_whitelist_path: configs/rolling_hash_whitelist.json
+  runtime_mode: local
+  local_threshold: 0.8
+  adaptation_weight: 0.25
+  inference_mode: python-service
+  inference_url: http://127.0.0.1:8010/predict
+  bind_host: 0.0.0.0
+  bind_port: 8010
+
+macro_engine:
+  bind_host: 0.0.0.0
+  bind_port: 8005
+  trigger_path: /api/v1/trigger
+  decision_labels:
+    - ALLOW
+    - ISOLATE
+    - RECALIBRATE
+
+graph_builder:
+  mode: triggered-neighborhood
+  telemetry_sample_path: src/proposed_bpf/macro_agent/tetragon_sample.json
+  max_neighbor_pods: 5
+  prefer_k8s_api_client: true
+  metadata_cache_ttl_seconds: 30
+  kubectl_timeout_seconds: 15
+  include_nodes:
+    - pod
+    - namespace
+    - node
+    - serviceaccount
+    - external_endpoint
+  include_edges:
+    - pod_to_node
+    - pod_to_namespace
+    - pod_to_serviceaccount
+    - pod_to_service
+    - workload_to_deployment
+    - pod_to_external_endpoint
+    - pod_to_pod_network
+    - pod_to_privileged_action
+
+training:
+  local_model_type: syscall2vec_1dcnn_deepsvdd
+  model_dir: artifacts/models/local
+  calibration_dir: artifacts/calibration
+  dataset_dir: datasets
+  train_split: 0.8
+  val_split: 0.2
+  local_seq_length: 64
+  local_embedding_dim: 16
+  local_latent_dim: 32
+
+benchmark:
+  repetitions: 5
+  warmup_seconds: 30
+  scenarios:
+    - normal
+    - benign_drift
+    - attacks
+  metrics:
+    - precision
+    - recall
+    - f1
+    - fpr
+    - local_latency_ms
+    - macro_latency_ms
+    - end_to_end_ms
+    - cpu_percent
+    - memory_mb
+    - event_reduction_rate
+    - recalibration_rate

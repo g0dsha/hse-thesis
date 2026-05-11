@@ -1,0 +1,2626 @@
+{
+  "label": "full live shared comparison, macro-context-only",
+  "generated_at": "2026-04-29T12:40:01.945846+00:00",
+  "confidence_interval": {
+    "level": 0.95,
+    "method": "Student t interval over independent run-level metrics"
+  },
+  "artifacts": [
+    "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed201.json",
+    "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed202.json",
+    "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed203.json"
+  ],
+  "run_count": 3,
+  "scenario_count": {
+    "n": 3,
+    "mean": 75.0,
+    "stddev": 0.0,
+    "ci95_half_width": 0.0,
+    "ci95_low": 75.0,
+    "ci95_high": 75.0,
+    "values": [
+      75.0,
+      75.0,
+      75.0
+    ]
+  },
+  "valid_scenario_count": {
+    "n": 3,
+    "mean": 71.333333,
+    "stddev": 1.154701,
+    "ci95_half_width": 2.868435,
+    "ci95_low": 68.464898,
+    "ci95_high": 74.201768,
+    "values": [
+      70.0,
+      72.0,
+      72.0
+    ]
+  },
+  "invalid_scenario_count": {
+    "n": 3,
+    "mean": 3.666667,
+    "stddev": 1.154701,
+    "ci95_half_width": 2.868435,
+    "ci95_low": 0.798232,
+    "ci95_high": 6.535102,
+    "values": [
+      5.0,
+      3.0,
+      3.0
+    ]
+  },
+  "run_summaries": [
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed201.json",
+      "seed": 201,
+      "duration_s": 2179.362,
+      "scenario_count": 75,
+      "valid_count": 70,
+      "invalid_count": 5,
+      "invalid_scenarios": [
+        "token-attack-late-workload-trace",
+        "maintenance-remote-exec-workflow-trace",
+        "probe-ssh-file",
+        "remote-exec-workload-trace",
+        "token-recon-chain"
+      ],
+      "metrics": {
+        "falco": {
+          "tp": 28,
+          "fp": 16,
+          "tn": 20,
+          "fn": 11,
+          "precision": 0.6364,
+          "recall": 0.7179,
+          "f1": 0.6747,
+          "fpr": 0.4444,
+          "avg_detection_latency_s": 16.471
+        },
+        "local_fast_path": {
+          "tp": 34,
+          "fp": 30,
+          "tn": 6,
+          "fn": 5,
+          "precision": 0.5312,
+          "recall": 0.8718,
+          "f1": 0.6602,
+          "fpr": 0.8333,
+          "avg_detection_latency_s": 3.526
+        },
+        "dual_path": {
+          "tp": 26,
+          "fp": 0,
+          "tn": 36,
+          "fn": 13,
+          "precision": 1.0,
+          "recall": 0.6667,
+          "f1": 0.8,
+          "fpr": 0.0,
+          "avg_detection_latency_s": 8.845
+        },
+        "dual_path_detection": {
+          "tp": 28,
+          "fp": 0,
+          "tn": 36,
+          "fn": 11,
+          "precision": 1.0,
+          "recall": 0.7179,
+          "f1": 0.8358,
+          "fpr": 0.0,
+          "avg_detection_latency_s": 8.687
+        }
+      }
+    },
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed202.json",
+      "seed": 202,
+      "duration_s": 2144.557,
+      "scenario_count": 75,
+      "valid_count": 72,
+      "invalid_count": 3,
+      "invalid_scenarios": [
+        "token-attack-workload-trace",
+        "token-attack-loop-trace",
+        "token-attack-late-workload-trace"
+      ],
+      "metrics": {
+        "falco": {
+          "tp": 28,
+          "fp": 16,
+          "tn": 20,
+          "fn": 11,
+          "precision": 0.6364,
+          "recall": 0.7179,
+          "f1": 0.6747,
+          "fpr": 0.4444,
+          "avg_detection_latency_s": 16.513
+        },
+        "local_fast_path": {
+          "tp": 36,
+          "fp": 34,
+          "tn": 2,
+          "fn": 3,
+          "precision": 0.5143,
+          "recall": 0.9231,
+          "f1": 0.6606,
+          "fpr": 0.9444,
+          "avg_detection_latency_s": 3.041
+        },
+        "dual_path": {
+          "tp": 31,
+          "fp": 0,
+          "tn": 36,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.7949,
+          "f1": 0.8857,
+          "fpr": 0.0,
+          "avg_detection_latency_s": 8.288
+        },
+        "dual_path_detection": {
+          "tp": 33,
+          "fp": 1,
+          "tn": 35,
+          "fn": 6,
+          "precision": 0.9706,
+          "recall": 0.8462,
+          "f1": 0.9041,
+          "fpr": 0.0278,
+          "avg_detection_latency_s": 8.019
+        }
+      }
+    },
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/live_full_context_seed203.json",
+      "seed": 203,
+      "duration_s": 2142.034,
+      "scenario_count": 75,
+      "valid_count": 72,
+      "invalid_count": 3,
+      "invalid_scenarios": [
+        "token-attack-late-workload-trace",
+        "maintenance-remote-exec-workflow-trace",
+        "token-attack-loop-trace"
+      ],
+      "metrics": {
+        "falco": {
+          "tp": 28,
+          "fp": 16,
+          "tn": 20,
+          "fn": 11,
+          "precision": 0.6364,
+          "recall": 0.7179,
+          "f1": 0.6747,
+          "fpr": 0.4444,
+          "avg_detection_latency_s": 16.459
+        },
+        "local_fast_path": {
+          "tp": 36,
+          "fp": 33,
+          "tn": 3,
+          "fn": 3,
+          "precision": 0.5217,
+          "recall": 0.9231,
+          "f1": 0.6667,
+          "fpr": 0.9167,
+          "avg_detection_latency_s": 2.834
+        },
+        "dual_path": {
+          "tp": 31,
+          "fp": 0,
+          "tn": 36,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.7949,
+          "f1": 0.8857,
+          "fpr": 0.0,
+          "avg_detection_latency_s": 8.493
+        },
+        "dual_path_detection": {
+          "tp": 34,
+          "fp": 1,
+          "tn": 35,
+          "fn": 5,
+          "precision": 0.9714,
+          "recall": 0.8718,
+          "f1": 0.9189,
+          "fpr": 0.0278,
+          "avg_detection_latency_s": 8.006
+        }
+      }
+    }
+  ],
+  "metrics_ci": {
+    "dual_path": {
+      "avg_detection_latency_s": {
+        "n": 3,
+        "mean": 8.542,
+        "stddev": 0.281714,
+        "ci95_half_width": 0.699817,
+        "ci95_low": 7.842183,
+        "ci95_high": 9.241817,
+        "values": [
+          8.845,
+          8.288,
+          8.493
+        ]
+      },
+      "f1": {
+        "n": 3,
+        "mean": 0.857133,
+        "stddev": 0.049479,
+        "ci95_half_width": 0.122912,
+        "ci95_low": 0.734221,
+        "ci95_high": 0.980046,
+        "values": [
+          0.8,
+          0.8857,
+          0.8857
+        ]
+      },
+      "fn": {
+        "n": 3,
+        "mean": 9.666667,
+        "stddev": 2.886751,
+        "ci95_half_width": 7.171088,
+        "ci95_low": 2.495579,
+        "ci95_high": 16.837755,
+        "values": [
+          13.0,
+          8.0,
+          8.0
+        ]
+      },
+      "fp": {
+        "n": 3,
+        "mean": 0.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "fpr": {
+        "n": 3,
+        "mean": 0.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "precision": {
+        "n": 3,
+        "mean": 1.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0,
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "recall": {
+        "n": 3,
+        "mean": 0.752167,
+        "stddev": 0.074016,
+        "ci95_half_width": 0.183867,
+        "ci95_low": 0.5683,
+        "ci95_high": 0.936033,
+        "values": [
+          0.6667,
+          0.7949,
+          0.7949
+        ]
+      },
+      "tn": {
+        "n": 3,
+        "mean": 36.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 36.0,
+        "ci95_high": 36.0,
+        "values": [
+          36.0,
+          36.0,
+          36.0
+        ]
+      },
+      "tp": {
+        "n": 3,
+        "mean": 29.333333,
+        "stddev": 2.886751,
+        "ci95_half_width": 7.171088,
+        "ci95_low": 22.162245,
+        "ci95_high": 36.504421,
+        "values": [
+          26.0,
+          31.0,
+          31.0
+        ]
+      }
+    },
+    "dual_path_detection": {
+      "avg_detection_latency_s": {
+        "n": 3,
+        "mean": 8.237333,
+        "stddev": 0.389477,
+        "ci95_half_width": 0.967515,
+        "ci95_low": 7.269819,
+        "ci95_high": 9.204848,
+        "values": [
+          8.687,
+          8.019,
+          8.006
+        ]
+      },
+      "f1": {
+        "n": 3,
+        "mean": 0.886267,
+        "stddev": 0.044327,
+        "ci95_half_width": 0.110116,
+        "ci95_low": 0.776151,
+        "ci95_high": 0.996382,
+        "values": [
+          0.8358,
+          0.9041,
+          0.9189
+        ]
+      },
+      "fn": {
+        "n": 3,
+        "mean": 7.333333,
+        "stddev": 3.21455,
+        "ci95_half_width": 7.985386,
+        "ci95_low": -0.652052,
+        "ci95_high": 15.318719,
+        "values": [
+          11.0,
+          6.0,
+          5.0
+        ]
+      },
+      "fp": {
+        "n": 3,
+        "mean": 0.666667,
+        "stddev": 0.57735,
+        "ci95_half_width": 1.434218,
+        "ci95_low": -0.767551,
+        "ci95_high": 2.100884,
+        "values": [
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "fpr": {
+        "n": 3,
+        "mean": 0.018533,
+        "stddev": 0.01605,
+        "ci95_half_width": 0.039871,
+        "ci95_low": -0.021338,
+        "ci95_high": 0.058405,
+        "values": [
+          0.0,
+          0.0278,
+          0.0278
+        ]
+      },
+      "precision": {
+        "n": 3,
+        "mean": 0.980667,
+        "stddev": 0.016748,
+        "ci95_half_width": 0.041604,
+        "ci95_low": 0.939062,
+        "ci95_high": 1.022271,
+        "values": [
+          1.0,
+          0.9706,
+          0.9714
+        ]
+      },
+      "recall": {
+        "n": 3,
+        "mean": 0.811967,
+        "stddev": 0.082464,
+        "ci95_half_width": 0.204851,
+        "ci95_low": 0.607116,
+        "ci95_high": 1.016818,
+        "values": [
+          0.7179,
+          0.8462,
+          0.8718
+        ]
+      },
+      "tn": {
+        "n": 3,
+        "mean": 35.333333,
+        "stddev": 0.57735,
+        "ci95_half_width": 1.434218,
+        "ci95_low": 33.899116,
+        "ci95_high": 36.767551,
+        "values": [
+          36.0,
+          35.0,
+          35.0
+        ]
+      },
+      "tp": {
+        "n": 3,
+        "mean": 31.666667,
+        "stddev": 3.21455,
+        "ci95_half_width": 7.985386,
+        "ci95_low": 23.681281,
+        "ci95_high": 39.652052,
+        "values": [
+          28.0,
+          33.0,
+          34.0
+        ]
+      }
+    },
+    "falco": {
+      "avg_detection_latency_s": {
+        "n": 3,
+        "mean": 16.481,
+        "stddev": 0.028355,
+        "ci95_half_width": 0.070437,
+        "ci95_low": 16.410563,
+        "ci95_high": 16.551437,
+        "values": [
+          16.471,
+          16.513,
+          16.459
+        ]
+      },
+      "f1": {
+        "n": 3,
+        "mean": 0.6747,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.6747,
+        "ci95_high": 0.6747,
+        "values": [
+          0.6747,
+          0.6747,
+          0.6747
+        ]
+      },
+      "fn": {
+        "n": 3,
+        "mean": 11.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 11.0,
+        "ci95_high": 11.0,
+        "values": [
+          11.0,
+          11.0,
+          11.0
+        ]
+      },
+      "fp": {
+        "n": 3,
+        "mean": 16.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 16.0,
+        "ci95_high": 16.0,
+        "values": [
+          16.0,
+          16.0,
+          16.0
+        ]
+      },
+      "fpr": {
+        "n": 3,
+        "mean": 0.4444,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.4444,
+        "ci95_high": 0.4444,
+        "values": [
+          0.4444,
+          0.4444,
+          0.4444
+        ]
+      },
+      "precision": {
+        "n": 3,
+        "mean": 0.6364,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.6364,
+        "ci95_high": 0.6364,
+        "values": [
+          0.6364,
+          0.6364,
+          0.6364
+        ]
+      },
+      "recall": {
+        "n": 3,
+        "mean": 0.7179,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 0.7179,
+        "ci95_high": 0.7179,
+        "values": [
+          0.7179,
+          0.7179,
+          0.7179
+        ]
+      },
+      "tn": {
+        "n": 3,
+        "mean": 20.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 20.0,
+        "ci95_high": 20.0,
+        "values": [
+          20.0,
+          20.0,
+          20.0
+        ]
+      },
+      "tp": {
+        "n": 3,
+        "mean": 28.0,
+        "stddev": 0.0,
+        "ci95_half_width": 0.0,
+        "ci95_low": 28.0,
+        "ci95_high": 28.0,
+        "values": [
+          28.0,
+          28.0,
+          28.0
+        ]
+      }
+    },
+    "local_fast_path": {
+      "avg_detection_latency_s": {
+        "n": 3,
+        "mean": 3.133667,
+        "stddev": 0.355185,
+        "ci95_half_width": 0.882328,
+        "ci95_low": 2.251338,
+        "ci95_high": 4.015995,
+        "values": [
+          3.526,
+          3.041,
+          2.834
+        ]
+      },
+      "f1": {
+        "n": 3,
+        "mean": 0.6625,
+        "stddev": 0.003643,
+        "ci95_half_width": 0.009049,
+        "ci95_low": 0.653451,
+        "ci95_high": 0.671549,
+        "values": [
+          0.6602,
+          0.6606,
+          0.6667
+        ]
+      },
+      "fn": {
+        "n": 3,
+        "mean": 3.666667,
+        "stddev": 1.154701,
+        "ci95_half_width": 2.868435,
+        "ci95_low": 0.798232,
+        "ci95_high": 6.535102,
+        "values": [
+          5.0,
+          3.0,
+          3.0
+        ]
+      },
+      "fp": {
+        "n": 3,
+        "mean": 32.333333,
+        "stddev": 2.081666,
+        "ci95_half_width": 5.171145,
+        "ci95_low": 27.162188,
+        "ci95_high": 37.504478,
+        "values": [
+          30.0,
+          34.0,
+          33.0
+        ]
+      },
+      "fpr": {
+        "n": 3,
+        "mean": 0.898133,
+        "stddev": 0.05783,
+        "ci95_half_width": 0.143658,
+        "ci95_low": 0.754475,
+        "ci95_high": 1.041792,
+        "values": [
+          0.8333,
+          0.9444,
+          0.9167
+        ]
+      },
+      "precision": {
+        "n": 3,
+        "mean": 0.5224,
+        "stddev": 0.008472,
+        "ci95_half_width": 0.021045,
+        "ci95_low": 0.501355,
+        "ci95_high": 0.543445,
+        "values": [
+          0.5312,
+          0.5143,
+          0.5217
+        ]
+      },
+      "recall": {
+        "n": 3,
+        "mean": 0.906,
+        "stddev": 0.029618,
+        "ci95_half_width": 0.073575,
+        "ci95_low": 0.832425,
+        "ci95_high": 0.979575,
+        "values": [
+          0.8718,
+          0.9231,
+          0.9231
+        ]
+      },
+      "tn": {
+        "n": 3,
+        "mean": 3.666667,
+        "stddev": 2.081666,
+        "ci95_half_width": 5.171145,
+        "ci95_low": -1.504478,
+        "ci95_high": 8.837812,
+        "values": [
+          6.0,
+          2.0,
+          3.0
+        ]
+      },
+      "tp": {
+        "n": 3,
+        "mean": 35.333333,
+        "stddev": 1.154701,
+        "ci95_half_width": 2.868435,
+        "ci95_low": 32.464898,
+        "ci95_high": 38.201768,
+        "values": [
+          34.0,
+          36.0,
+          36.0
+        ]
+      }
+    }
+  },
+  "by_block_ci": {
+    "dual_path": {
+      "falco_strong": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 2.082667,
+          "stddev": 0.963679,
+          "ci95_half_width": 2.39391,
+          "ci95_low": -0.311244,
+          "ci95_high": 4.476577,
+          "values": [
+            3.173,
+            1.345,
+            1.73
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.962967,
+          "stddev": 0.064144,
+          "ci95_half_width": 0.159342,
+          "ci95_low": 0.803625,
+          "ci95_high": 1.122308,
+          "values": [
+            0.8889,
+            1.0,
+            1.0
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.333333,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": -1.100884,
+          "ci95_high": 1.767551,
+          "values": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.933333,
+          "stddev": 0.11547,
+          "ci95_half_width": 0.286844,
+          "ci95_low": 0.64649,
+          "ci95_high": 1.220177,
+          "values": [
+            0.8,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 4.666667,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 3.232449,
+          "ci95_high": 6.100884,
+          "values": [
+            4.0,
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "general": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 9.711333,
+          "stddev": 0.365076,
+          "ci95_half_width": 0.906899,
+          "ci95_low": 8.804435,
+          "ci95_high": 10.618232,
+          "values": [
+            10.131,
+            9.467,
+            9.536
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.846533,
+          "stddev": 0.078858,
+          "ci95_half_width": 0.195895,
+          "ci95_low": 0.650639,
+          "ci95_high": 1.042428,
+          "values": [
+            0.7568,
+            0.878,
+            0.9048
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 6.0,
+          "stddev": 2.645751,
+          "ci95_half_width": 6.572411,
+          "ci95_low": -0.572411,
+          "ci95_high": 12.572411,
+          "values": [
+            9.0,
+            5.0,
+            4.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.739133,
+          "stddev": 0.115033,
+          "ci95_half_width": 0.285759,
+          "ci95_low": 0.453374,
+          "ci95_high": 1.024892,
+          "values": [
+            0.6087,
+            0.7826,
+            0.8261
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 27.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 27.0,
+          "ci95_high": 27.0,
+          "values": [
+            27.0,
+            27.0,
+            27.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 17.0,
+          "stddev": 2.645751,
+          "ci95_half_width": 6.572411,
+          "ci95_low": 10.427589,
+          "ci95_high": 23.572411,
+          "values": [
+            14.0,
+            18.0,
+            19.0
+          ]
+        }
+      },
+      "graph_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 6.604,
+          "stddev": 0.580865,
+          "ci95_half_width": 1.442948,
+          "ci95_low": 5.161052,
+          "ci95_high": 8.046948,
+          "values": [
+            6.296,
+            6.242,
+            7.274
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.611133,
+          "stddev": 0.096244,
+          "ci95_half_width": 0.239084,
+          "ci95_low": 0.372049,
+          "ci95_high": 0.850217,
+          "values": [
+            0.6667,
+            0.6667,
+            0.5
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 3.333333,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 1.899116,
+          "ci95_high": 4.767551,
+          "values": [
+            3.0,
+            3.0,
+            4.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.444433,
+          "stddev": 0.096244,
+          "ci95_half_width": 0.239084,
+          "ci95_low": 0.205349,
+          "ci95_high": 0.683517,
+          "values": [
+            0.5,
+            0.5,
+            0.3333
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 2.666667,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 1.232449,
+          "ci95_high": 4.100884,
+          "values": [
+            3.0,
+            3.0,
+            2.0
+          ]
+        }
+      },
+      "macro_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 7.865,
+          "stddev": 0.054781,
+          "ci95_half_width": 0.136085,
+          "ci95_low": 7.728915,
+          "ci95_high": 8.001085,
+          "values": [
+            7.804,
+            7.91,
+            7.881
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "dual_path_detection": {
+      "falco_strong": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 2.082667,
+          "stddev": 0.963679,
+          "ci95_half_width": 2.39391,
+          "ci95_low": -0.311244,
+          "ci95_high": 4.476577,
+          "values": [
+            3.173,
+            1.345,
+            1.73
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.962967,
+          "stddev": 0.064144,
+          "ci95_half_width": 0.159342,
+          "ci95_low": 0.803625,
+          "ci95_high": 1.122308,
+          "values": [
+            0.8889,
+            1.0,
+            1.0
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.333333,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": -1.100884,
+          "ci95_high": 1.767551,
+          "values": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.933333,
+          "stddev": 0.11547,
+          "ci95_half_width": 0.286844,
+          "ci95_low": 0.64649,
+          "ci95_high": 1.220177,
+          "values": [
+            0.8,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 4.666667,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 3.232449,
+          "ci95_high": 6.100884,
+          "values": [
+            4.0,
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "general": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 9.524,
+          "stddev": 0.53136,
+          "ci95_half_width": 1.31997,
+          "ci95_low": 8.20403,
+          "ci95_high": 10.84397,
+          "values": [
+            10.131,
+            9.298,
+            9.143
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.832533,
+          "stddev": 0.066922,
+          "ci95_half_width": 0.166243,
+          "ci95_low": 0.66629,
+          "ci95_high": 0.998777,
+          "values": [
+            0.7568,
+            0.8571,
+            0.8837
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 6.0,
+          "stddev": 2.645751,
+          "ci95_half_width": 6.572411,
+          "ci95_low": -0.572411,
+          "ci95_high": 12.572411,
+          "values": [
+            9.0,
+            5.0,
+            4.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.666667,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": -0.767551,
+          "ci95_high": 2.100884,
+          "values": [
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.024667,
+          "stddev": 0.021362,
+          "ci95_half_width": 0.053066,
+          "ci95_low": -0.028399,
+          "ci95_high": 0.077733,
+          "values": [
+            0.0,
+            0.037,
+            0.037
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.9658,
+          "stddev": 0.029647,
+          "ci95_half_width": 0.073646,
+          "ci95_low": 0.892154,
+          "ci95_high": 1.039446,
+          "values": [
+            1.0,
+            0.9474,
+            0.95
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.739133,
+          "stddev": 0.115033,
+          "ci95_half_width": 0.285759,
+          "ci95_low": 0.453374,
+          "ci95_high": 1.024892,
+          "values": [
+            0.6087,
+            0.7826,
+            0.8261
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 26.333333,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 24.899116,
+          "ci95_high": 27.767551,
+          "values": [
+            27.0,
+            26.0,
+            26.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 17.0,
+          "stddev": 2.645751,
+          "ci95_half_width": 6.572411,
+          "ci95_low": 10.427589,
+          "ci95_high": 23.572411,
+          "values": [
+            14.0,
+            18.0,
+            19.0
+          ]
+        }
+      },
+      "graph_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 5.253667,
+          "stddev": 0.28405,
+          "ci95_half_width": 0.705619,
+          "ci95_low": 4.548048,
+          "ci95_high": 5.959286,
+          "values": [
+            5.108,
+            5.072,
+            5.581
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.9091,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.9091,
+          "ci95_high": 0.9091,
+          "values": [
+            0.9091,
+            0.9091,
+            0.9091
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.8333,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.8333,
+          "ci95_high": 0.8333,
+          "values": [
+            0.8333,
+            0.8333,
+            0.8333
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "macro_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 7.865,
+          "stddev": 0.054781,
+          "ci95_half_width": 0.136085,
+          "ci95_low": 7.728915,
+          "ci95_high": 8.001085,
+          "values": [
+            7.804,
+            7.91,
+            7.881
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      }
+    },
+    "falco": {
+      "falco_strong": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 9.201,
+          "stddev": 0.014177,
+          "ci95_half_width": 0.035219,
+          "ci95_low": 9.165781,
+          "ci95_high": 9.236219,
+          "values": [
+            9.217,
+            9.19,
+            9.196
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.8889,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.8889,
+          "ci95_high": 0.8889,
+          "values": [
+            0.8889,
+            0.8889,
+            0.8889
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.8,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.8,
+          "ci95_high": 0.8,
+          "values": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        }
+      },
+      "general": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 18.664333,
+          "stddev": 0.030022,
+          "ci95_half_width": 0.074579,
+          "ci95_low": 18.589754,
+          "ci95_high": 18.738913,
+          "values": [
+            18.663,
+            18.695,
+            18.635
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.72,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.72,
+          "ci95_high": 0.72,
+          "values": [
+            0.72,
+            0.72,
+            0.72
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 9.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 9.0,
+          "ci95_high": 9.0,
+          "values": [
+            9.0,
+            9.0,
+            9.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.3333,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.3333,
+          "ci95_high": 0.3333,
+          "values": [
+            0.3333,
+            0.3333,
+            0.3333
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.6667,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.6667,
+          "ci95_high": 0.6667,
+          "values": [
+            0.6667,
+            0.6667,
+            0.6667
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.7826,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.7826,
+          "ci95_high": 0.7826,
+          "values": [
+            0.7826,
+            0.7826,
+            0.7826
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 18.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 18.0,
+          "ci95_high": 18.0,
+          "values": [
+            18.0,
+            18.0,
+            18.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 18.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 18.0,
+          "ci95_high": 18.0,
+          "values": [
+            18.0,
+            18.0,
+            18.0
+          ]
+        }
+      },
+      "graph_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 9.083667,
+          "stddev": 0.010504,
+          "ci95_half_width": 0.026093,
+          "ci95_low": 9.057573,
+          "ci95_high": 9.10976,
+          "values": [
+            9.084,
+            9.073,
+            9.094
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.3636,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.3636,
+          "ci95_high": 0.3636,
+          "values": [
+            0.3636,
+            0.3636,
+            0.3636
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 3.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 3.0,
+          "ci95_high": 3.0,
+          "values": [
+            3.0,
+            3.0,
+            3.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.75,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.75,
+          "ci95_high": 0.75,
+          "values": [
+            0.75,
+            0.75,
+            0.75
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.4,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.4,
+          "ci95_high": 0.4,
+          "values": [
+            0.4,
+            0.4,
+            0.4
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.3333,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.3333,
+          "ci95_high": 0.3333,
+          "values": [
+            0.3333,
+            0.3333,
+            0.3333
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 2.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 2.0,
+          "ci95_high": 2.0,
+          "values": [
+            2.0,
+            2.0,
+            2.0
+          ]
+        }
+      },
+      "macro_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 16.601667,
+          "stddev": 0.095422,
+          "ci95_half_width": 0.237041,
+          "ci95_low": 16.364626,
+          "ci95_high": 16.838708,
+          "values": [
+            16.521,
+            16.707,
+            16.577
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.6154,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.6154,
+          "ci95_high": 0.6154,
+          "values": [
+            0.6154,
+            0.6154,
+            0.6154
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.8,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.8,
+          "ci95_high": 0.8,
+          "values": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.5,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.5,
+          "ci95_high": 0.5,
+          "values": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.8,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.8,
+          "ci95_high": 0.8,
+          "values": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        }
+      }
+    },
+    "local_fast_path": {
+      "falco_strong": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 1.383,
+          "stddev": 0.443009,
+          "ci95_half_width": 1.100495,
+          "ci95_low": 0.282505,
+          "ci95_high": 2.483495,
+          "values": [
+            1.535,
+            0.884,
+            1.73
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "general": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 3.075667,
+          "stddev": 0.486009,
+          "ci95_half_width": 1.207312,
+          "ci95_low": 1.868354,
+          "ci95_high": 4.282979,
+          "values": [
+            3.574,
+            3.05,
+            2.603
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.565533,
+          "stddev": 0.010161,
+          "ci95_half_width": 0.025242,
+          "ci95_low": 0.540291,
+          "ci95_high": 0.590776,
+          "values": [
+            0.5538,
+            0.5714,
+            0.5714
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 3.666667,
+          "stddev": 1.154701,
+          "ci95_half_width": 2.868435,
+          "ci95_low": 0.798232,
+          "ci95_high": 6.535102,
+          "values": [
+            5.0,
+            3.0,
+            3.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 26.0,
+          "stddev": 1.732051,
+          "ci95_half_width": 4.302653,
+          "ci95_low": 21.697347,
+          "ci95_high": 30.302653,
+          "values": [
+            24.0,
+            27.0,
+            27.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.962967,
+          "stddev": 0.064144,
+          "ci95_half_width": 0.159342,
+          "ci95_low": 0.803625,
+          "ci95_high": 1.122308,
+          "values": [
+            0.8889,
+            1.0,
+            1.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.426533,
+          "stddev": 0.00179,
+          "ci95_half_width": 0.004446,
+          "ci95_low": 0.422087,
+          "ci95_high": 0.430979,
+          "values": [
+            0.4286,
+            0.4255,
+            0.4255
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 0.8406,
+          "stddev": 0.050229,
+          "ci95_half_width": 0.124777,
+          "ci95_low": 0.715823,
+          "ci95_high": 0.965377,
+          "values": [
+            0.7826,
+            0.8696,
+            0.8696
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 1.732051,
+          "ci95_half_width": 4.302653,
+          "ci95_low": -3.302653,
+          "ci95_high": 5.302653,
+          "values": [
+            3.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 19.333333,
+          "stddev": 1.154701,
+          "ci95_half_width": 2.868435,
+          "ci95_low": 16.464898,
+          "ci95_high": 22.201768,
+          "values": [
+            18.0,
+            20.0,
+            20.0
+          ]
+        }
+      },
+      "graph_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 1.56,
+          "stddev": 0.181406,
+          "ci95_half_width": 0.450637,
+          "ci95_low": 1.109363,
+          "ci95_high": 2.010637,
+          "values": [
+            1.386,
+            1.546,
+            1.748
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.75,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.75,
+          "ci95_high": 0.75,
+          "values": [
+            0.75,
+            0.75,
+            0.75
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 4.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 4.0,
+          "ci95_high": 4.0,
+          "values": [
+            4.0,
+            4.0,
+            4.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.6,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.6,
+          "ci95_high": 0.6,
+          "values": [
+            0.6,
+            0.6,
+            0.6
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 6.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 6.0,
+          "ci95_high": 6.0,
+          "values": [
+            6.0,
+            6.0,
+            6.0
+          ]
+        }
+      },
+      "macro_value": {
+        "avg_detection_latency_s": {
+          "n": 3,
+          "mean": 5.871,
+          "stddev": 0.47803,
+          "ci95_half_width": 1.187493,
+          "ci95_low": 4.683507,
+          "ci95_high": 7.058493,
+          "values": [
+            6.422,
+            5.567,
+            5.624
+          ]
+        },
+        "f1": {
+          "n": 3,
+          "mean": 0.811933,
+          "stddev": 0.037008,
+          "ci95_half_width": 0.091933,
+          "ci95_low": 0.72,
+          "ci95_high": 0.903867,
+          "values": [
+            0.8333,
+            0.7692,
+            0.8333
+          ]
+        },
+        "fn": {
+          "n": 3,
+          "mean": 0.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "fp": {
+          "n": 3,
+          "mean": 2.333333,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 0.899116,
+          "ci95_high": 3.767551,
+          "values": [
+            2.0,
+            3.0,
+            2.0
+          ]
+        },
+        "fpr": {
+          "n": 3,
+          "mean": 0.466667,
+          "stddev": 0.11547,
+          "ci95_half_width": 0.286844,
+          "ci95_low": 0.179823,
+          "ci95_high": 0.75351,
+          "values": [
+            0.4,
+            0.6,
+            0.4
+          ]
+        },
+        "precision": {
+          "n": 3,
+          "mean": 0.684533,
+          "stddev": 0.051557,
+          "ci95_half_width": 0.128076,
+          "ci95_low": 0.556458,
+          "ci95_high": 0.812609,
+          "values": [
+            0.7143,
+            0.625,
+            0.7143
+          ]
+        },
+        "recall": {
+          "n": 3,
+          "mean": 1.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tn": {
+          "n": 3,
+          "mean": 2.666667,
+          "stddev": 0.57735,
+          "ci95_half_width": 1.434218,
+          "ci95_low": 1.232449,
+          "ci95_high": 4.100884,
+          "values": [
+            3.0,
+            2.0,
+            3.0
+          ]
+        },
+        "tp": {
+          "n": 3,
+          "mean": 5.0,
+          "stddev": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_low": 5.0,
+          "ci95_high": 5.0,
+          "values": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      }
+    }
+  }
+}

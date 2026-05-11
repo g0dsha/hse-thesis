@@ -1,0 +1,247 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: {runtime_namespace}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: macro-agent
+  namespace: {runtime_namespace}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: local-model-service
+  namespace: {runtime_namespace}
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: dual-path-agent
+  namespace: {runtime_namespace}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: thesis-macro-metadata-reader
+rules:
+  - apiGroups: [""]
+    resources: ["pods", "services", "namespaces"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: thesis-macro-metadata-reader
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: thesis-macro-metadata-reader
+subjects:
+  - kind: ServiceAccount
+    name: macro-agent
+    namespace: {runtime_namespace}
+  - kind: ServiceAccount
+    name: local-model-service
+    namespace: {runtime_namespace}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: local-model-service
+  namespace: {runtime_namespace}
+spec:
+  selector:
+    app: local-model-service
+  ports:
+    - name: http
+      port: 8010
+      targetPort: 8010
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: local-model-service
+  namespace: {runtime_namespace}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: local-model-service
+  template:
+    metadata:
+      labels:
+        app: local-model-service
+    spec:
+      serviceAccountName: local-model-service
+      containers:
+        - name: local-model-service
+          image: {python_runtime_image}
+          imagePullPolicy: {image_pull_policy}
+          command: ["python", "-m", "prototype.src.proposed_bpf.local_model_service.app"]
+          env:
+            - name: PROTO_LOCAL_BIND_HOST
+              value: "0.0.0.0"
+            - name: PROTO_LOCAL_BIND_PORT
+              value: "8010"
+            - name: PROTO_LOCAL_MODEL_TYPE
+              value: "{local_model_type}"
+            - name: PROTO_LOCAL_RUNTIME_MODE
+              value: "{local_runtime_mode}"
+            - name: PROTO_CONFIG
+              value: "/app/prototype/configs/runtime.example.yaml"
+          ports:
+            - containerPort: 8010
+              name: http
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8010
+            initialDelaySeconds: 10
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8010
+            initialDelaySeconds: 20
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "1Gi"
+            limits:
+              cpu: "2"
+              memory: "4Gi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: macro-agent
+  namespace: {runtime_namespace}
+spec:
+  selector:
+    app: macro-agent
+  ports:
+    - name: http
+      port: 8005
+      targetPort: 8005
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: macro-agent
+  namespace: {runtime_namespace}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: macro-agent
+  template:
+    metadata:
+      labels:
+        app: macro-agent
+    spec:
+      serviceAccountName: macro-agent
+      containers:
+        - name: macro-agent
+          image: {python_runtime_image}
+          imagePullPolicy: {image_pull_policy}
+          command: ["python", "-m", "prototype.src.proposed_bpf.macro_agent.gat_trigger"]
+          env:
+            - name: PROTO_MACRO_BIND_HOST
+              value: "0.0.0.0"
+            - name: PROTO_MACRO_BIND_PORT
+              value: "8005"
+            - name: PROTO_MACRO_RUNTIME_MODE
+              value: "{macro_runtime_mode}"
+            - name: PROTO_CONFIG
+              value: "/app/prototype/configs/runtime.example.yaml"
+          ports:
+            - containerPort: 8005
+              name: http
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8005
+            initialDelaySeconds: 15
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8005
+            initialDelaySeconds: 30
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "1Gi"
+            limits:
+              cpu: "2"
+              memory: "4Gi"
+---
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: dual-path-agent
+  namespace: {runtime_namespace}
+spec:
+  selector:
+    matchLabels:
+      app: dual-path-agent
+  template:
+    metadata:
+      labels:
+        app: dual-path-agent
+    spec:
+      serviceAccountName: dual-path-agent
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+              - matchExpressions:
+                  - key: node-role.kubernetes.io/control-plane
+                    operator: DoesNotExist
+      initContainers:
+        - name: prepare-runtime-data
+          image: busybox:1.36
+          command:
+            - /bin/sh
+            - -c
+            - mkdir -p /runtime/raw && chown -R 65532:65532 /runtime
+          volumeMounts:
+            - name: runtime-data
+              mountPath: /runtime
+      containers:
+        - name: dual-path-agent
+          image: {agent_image}
+          imagePullPolicy: {image_pull_policy}
+          args:
+            - "-tetragon-address=127.0.0.1:54321"
+            - "-aggregation=2s"
+            - "-include-namespace=$(WATCH_NAMESPACE)"
+            - "-disable-rolling-whitelist=true"
+            - "-local-inference=http://local-model-service.{runtime_namespace}.svc.cluster.local:8010/predict"
+            - "-macro-agent=http://macro-agent.{runtime_namespace}.svc.cluster.local:8005/api/v1/trigger"
+            - "-telemetry-log=/runtime/raw/telemetry_accounting.jsonl"
+            - "-window-log=/runtime/raw/local_inference_windows.jsonl"
+          env:
+            - name: WATCH_NAMESPACE
+              value: "{workload_namespace}"
+          volumeMounts:
+            - name: runtime-data
+              mountPath: /runtime
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "256Mi"
+            limits:
+              cpu: "1"
+              memory: "1Gi"
+      volumes:
+        - name: runtime-data
+          hostPath:
+            path: /var/lib/thesis-runtime
+            type: DirectoryOrCreate

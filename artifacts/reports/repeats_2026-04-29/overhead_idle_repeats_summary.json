@@ -1,0 +1,422 @@
+{
+  "label": "overhead idle repeated runs",
+  "generated_at": "2026-04-29T12:40:02.018254+00:00",
+  "confidence_interval": {
+    "level": 0.95,
+    "method": "Student t interval over independent run-level aggregate means"
+  },
+  "artifacts": [
+    "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run1.json",
+    "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run2.json",
+    "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run3.json"
+  ],
+  "run_count": 3,
+  "duration_s": {
+    "n": 3,
+    "mean": 122.473667,
+    "stddev": 0.549244,
+    "ci95_half_width": 1.364399,
+    "ci95_low": 121.109268,
+    "ci95_high": 123.838065,
+    "values": [
+      122.091,
+      122.227,
+      123.103
+    ]
+  },
+  "sample_count": {
+    "n": 3,
+    "mean": 24.0,
+    "stddev": 0.0,
+    "ci95_half_width": 0.0,
+    "ci95_low": 24.0,
+    "ci95_high": 24.0,
+    "values": [
+      24.0,
+      24.0,
+      24.0
+    ]
+  },
+  "run_summaries": [
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run1.json",
+      "duration_s": 122.091,
+      "sample_count": 24,
+      "runtime_total_cpu_mcores_mean": 32.375,
+      "runtime_total_memory_mib_mean": 969.958,
+      "falco_cpu_mcores_mean": 79.5,
+      "falco_memory_mib_mean": 331.042
+    },
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run2.json",
+      "duration_s": 122.227,
+      "sample_count": 24,
+      "runtime_total_cpu_mcores_mean": 7.5,
+      "runtime_total_memory_mib_mean": 964.75,
+      "falco_cpu_mcores_mean": 81.417,
+      "falco_memory_mib_mean": 331.125
+    },
+    {
+      "artifact": "prototype/artifacts/reports/repeats_2026-04-29/overhead_idle_run3.json",
+      "duration_s": 123.103,
+      "sample_count": 24,
+      "runtime_total_cpu_mcores_mean": 6.333,
+      "runtime_total_memory_mib_mean": 928.0,
+      "falco_cpu_mcores_mean": 80.75,
+      "falco_memory_mib_mean": 331.0
+    }
+  ],
+  "metrics_ci": {
+    "runtime_pods.dual_path_agent.cpu_mcores.mean": {
+      "n": 3,
+      "mean": 2.291667,
+      "stddev": 0.397457,
+      "ci95_half_width": 0.987339,
+      "ci95_low": 1.304328,
+      "ci95_high": 3.279005,
+      "values": [
+        2.042,
+        2.75,
+        2.083
+      ]
+    },
+    "runtime_pods.dual_path_agent.cpu_mcores.max": {
+      "n": 3,
+      "mean": 13.0,
+      "stddev": 3.464102,
+      "ci95_half_width": 8.605305,
+      "ci95_low": 4.394695,
+      "ci95_high": 21.605305,
+      "values": [
+        9.0,
+        15.0,
+        15.0
+      ]
+    },
+    "runtime_pods.dual_path_agent.memory_mib.mean": {
+      "n": 3,
+      "mean": 185.194333,
+      "stddev": 22.826882,
+      "ci95_half_width": 56.705119,
+      "ci95_low": 128.489215,
+      "ci95_high": 241.899452,
+      "values": [
+        200.833,
+        195.75,
+        159.0
+      ]
+    },
+    "runtime_pods.dual_path_agent.memory_mib.max": {
+      "n": 3,
+      "mean": 187.0,
+      "stddev": 24.248711,
+      "ci95_half_width": 60.237138,
+      "ci95_low": 126.762862,
+      "ci95_high": 247.237138,
+      "values": [
+        201.0,
+        201.0,
+        159.0
+      ]
+    },
+    "runtime_pods.local_model_service.cpu_mcores.mean": {
+      "n": 3,
+      "mean": 4.777667,
+      "stddev": 2.328797,
+      "ci95_half_width": 5.785053,
+      "ci95_low": -1.007386,
+      "ci95_high": 10.56272,
+      "values": [
+        7.458,
+        3.625,
+        3.25
+      ]
+    },
+    "runtime_pods.local_model_service.cpu_mcores.max": {
+      "n": 3,
+      "mean": 26.666667,
+      "stddev": 39.259818,
+      "ci95_half_width": 97.526795,
+      "ci95_low": -70.860129,
+      "ci95_high": 124.193462,
+      "values": [
+        72.0,
+        4.0,
+        4.0
+      ]
+    },
+    "runtime_pods.local_model_service.memory_mib.mean": {
+      "n": 3,
+      "mean": 220.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 220.0,
+      "ci95_high": 220.0,
+      "values": [
+        220.0,
+        220.0,
+        220.0
+      ]
+    },
+    "runtime_pods.local_model_service.memory_mib.max": {
+      "n": 3,
+      "mean": 220.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 220.0,
+      "ci95_high": 220.0,
+      "values": [
+        220.0,
+        220.0,
+        220.0
+      ]
+    },
+    "runtime_pods.macro_agent.cpu_mcores.mean": {
+      "n": 3,
+      "mean": 8.333333,
+      "stddev": 12.593608,
+      "ci95_half_width": 31.284256,
+      "ci95_low": -22.950923,
+      "ci95_high": 39.617589,
+      "values": [
+        22.875,
+        1.125,
+        1.0
+      ]
+    },
+    "runtime_pods.macro_agent.cpu_mcores.max": {
+      "n": 3,
+      "mean": 174.333333,
+      "stddev": 299.356532,
+      "ci95_half_width": 743.642851,
+      "ci95_low": -569.309517,
+      "ci95_high": 917.976184,
+      "values": [
+        520.0,
+        2.0,
+        1.0
+      ]
+    },
+    "runtime_pods.macro_agent.memory_mib.mean": {
+      "n": 3,
+      "mean": 549.041667,
+      "stddev": 0.072169,
+      "ci95_half_width": 0.179277,
+      "ci95_low": 548.862389,
+      "ci95_high": 549.220944,
+      "values": [
+        549.125,
+        549.0,
+        549.0
+      ]
+    },
+    "runtime_pods.macro_agent.memory_mib.max": {
+      "n": 3,
+      "mean": 550.0,
+      "stddev": 1.732051,
+      "ci95_half_width": 4.302653,
+      "ci95_low": 545.697347,
+      "ci95_high": 554.302653,
+      "values": [
+        552.0,
+        549.0,
+        549.0
+      ]
+    },
+    "runtime_pods.runtime_total.cpu_mcores.mean": {
+      "n": 3,
+      "mean": 15.402667,
+      "stddev": 14.710049,
+      "ci95_half_width": 36.541788,
+      "ci95_low": -21.139121,
+      "ci95_high": 51.944455,
+      "values": [
+        32.375,
+        7.5,
+        6.333
+      ]
+    },
+    "runtime_pods.runtime_total.cpu_mcores.max": {
+      "n": 3,
+      "mean": 210.666667,
+      "stddev": 331.976405,
+      "ci95_half_width": 824.675107,
+      "ci95_low": -614.00844,
+      "ci95_high": 1035.341773,
+      "values": [
+        594.0,
+        19.0,
+        19.0
+      ]
+    },
+    "runtime_pods.runtime_total.memory_mib.mean": {
+      "n": 3,
+      "mean": 954.236,
+      "stddev": 22.869775,
+      "ci95_half_width": 56.811669,
+      "ci95_low": 897.424331,
+      "ci95_high": 1011.047669,
+      "values": [
+        969.958,
+        964.75,
+        928.0
+      ]
+    },
+    "runtime_pods.runtime_total.memory_mib.max": {
+      "n": 3,
+      "mean": 956.666667,
+      "stddev": 24.846194,
+      "ci95_half_width": 61.721366,
+      "ci95_low": 894.9453,
+      "ci95_high": 1018.388033,
+      "values": [
+        972.0,
+        970.0,
+        928.0
+      ]
+    },
+    "falco_runtime.cpu_mcores.mean": {
+      "n": 3,
+      "mean": 80.555667,
+      "stddev": 0.973163,
+      "ci95_half_width": 2.417471,
+      "ci95_low": 78.138196,
+      "ci95_high": 82.973138,
+      "values": [
+        79.5,
+        81.417,
+        80.75
+      ]
+    },
+    "falco_runtime.cpu_mcores.max": {
+      "n": 3,
+      "mean": 88.0,
+      "stddev": 2.645751,
+      "ci95_half_width": 6.572411,
+      "ci95_low": 81.427589,
+      "ci95_high": 94.572411,
+      "values": [
+        91.0,
+        87.0,
+        86.0
+      ]
+    },
+    "falco_runtime.memory_mib.mean": {
+      "n": 3,
+      "mean": 331.055667,
+      "stddev": 0.063611,
+      "ci95_half_width": 0.158018,
+      "ci95_low": 330.897649,
+      "ci95_high": 331.213685,
+      "values": [
+        331.042,
+        331.125,
+        331.0
+      ]
+    },
+    "falco_runtime.memory_mib.max": {
+      "n": 3,
+      "mean": 331.666667,
+      "stddev": 0.57735,
+      "ci95_half_width": 1.434218,
+      "ci95_low": 330.232449,
+      "ci95_high": 333.100884,
+      "values": [
+        332.0,
+        332.0,
+        331.0
+      ]
+    },
+    "telemetry_delta.post_kernel_events": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.ml_consumed_events": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.windows_flushed": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.local_inference_calls": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.local_anomalies": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.macro_triggers": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "telemetry_delta.raw_ingest_events": {
+      "n": 3,
+      "mean": 0.0,
+      "stddev": 0.0,
+      "ci95_half_width": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

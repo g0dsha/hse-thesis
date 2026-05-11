@@ -1,0 +1,21 @@
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicy
+metadata:
+  name: "dual-path-in-kernel-filter"
+  namespace: "kube-system"
+  annotations:
+    description: "In-kernel O(1) tracepoint filter for noisy infrastructure syscalls"
+spec:
+  tracepoints:
+    - subsystem: "syscalls"
+      event: "sys_enter_gettimeofday"
+      args: []
+      selectors:
+        - matchActions:
+            - action: NoPost
+    - subsystem: "syscalls"
+      event: "sys_enter_epoll_wait"
+      args: []
+      selectors:
+        - matchActions:
+            - action: NoPost
